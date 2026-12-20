@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню ресторана</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1>НАШЕ МЕНЮ</h1>
+        <p>Вкусные блюда и напитки</p>
+    </header>
+
+    <main class="container menu-section">
+        <h2>Меню ресторана</h2>
+        <p class="subtitle">Выберите категорию</p>
+
+        <nav class="categories">
+            <button class="category-btn active" data-category="all">Все</button>
+            <button class="category-btn" data-category="salads">Салаты</button>
+            <button class="category-btn" data-category="hot">Блюда</button>
+            <button class="category-btn" data-category="drinks">Напитки</button>
+        </nav>
+
+        <div id="menu-list" class="menu-list"></div>
+    </main>
+
+    <footer>
+        <p>Добро пожаловать!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
