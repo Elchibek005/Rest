@@ -4,7 +4,7 @@
 // Фото: поле image. Сейчас стоят бесплатные фото с Pexels и Wikimedia Commons (см. CREDITS.md).
 // Чтобы поставить своё фото, положите файл в images/menu/ и укажите путь: image: "images/menu/plov.jpg"
 
-const categories = ["salads", "assorti", "soups", "hot", "dastarkhan", "drinks"];
+const categories = ["salads", "assorti", "soups", "hot", "shashlik", "dastarkhan", "drinks", "alcohol"];
 
 const dishes = [
     // ---------- Салаты ----------
@@ -41,11 +41,17 @@ const dishes = [
     { name: "Маринованное ассорти", image: "https://images.pexels.com/photos/8909133/pexels-photo-8909133.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "assorti", desc: {
         ru: "Соленья, маринованные грибы и капуста", uz: "Tuzlamalar, marinadlangan qo'ziqorin va karam", kaa: "Duzlamalar, marinadlanǵan qozıqarın hám kapusta" } },
 
+    { name: "Фруктовое ассорти", image: "https://images.pexels.com/photos/38843173/pexels-photo-38843173.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "assorti", desc: {
+        ru: "Сезонные фрукты на большом блюде", uz: "Katta likopchada mavsumiy mevalar", kaa: "Úlken tabaqta máwsimlik miywe" } },
+
     // ---------- Супы ----------
     { name: "Нохат шорпа", image: "https://images.pexels.com/photos/17200447/pexels-photo-17200447.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "soups", desc: {
         ru: "Суп с нутом и мясом", uz: "No'xat va go'shtli sho'rva", kaa: "Noqat hám góshli sorpa" } },
     { name: "Мампар", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Beshbarmak1.jpg/500px-Beshbarmak1.jpg", category: "soups", desc: {
         ru: "Суп с мясом, овощами и тестом", uz: "Go'sht, sabzavot va xamirli sho'rva", kaa: "Gósh, palız ónimleri hám qamırlı sorpa" } },
+
+    { name: "Мастава", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Mastava.jpg/500px-Mastava.jpg", category: "soups", desc: {
+        ru: "Рисовый суп с мясом и овощами", uz: "Guruch, go'sht va sabzavotli sho'rva", kaa: "Gúrish, gósh hám palız ónimli sorpa" } },
 
     // ---------- Горячие блюда ----------
     { name: "Плов", image: "https://images.pexels.com/photos/32558904/pexels-photo-32558904.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "hot", desc: {
@@ -58,14 +64,23 @@ const dishes = [
         ru: "Мясо с домашней лапшой", uz: "Go'sht va uy lag'moni", kaa: "Gósh hám úy kesmesi" } },
     { name: "Бурак", image: "https://images.pexels.com/photos/17243554/pexels-photo-17243554.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "hot", desc: {
         ru: "Традиционное блюдо с начинкой", uz: "Ichi to'ldirilgan an'anaviy taom", kaa: "Ishi toltırılǵan dástúriy awqat" } },
-    { name: "Люля-кебаб", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Lula_kebab.jpg/500px-Lula_kebab.jpg", category: "hot", desc: {
-        ru: "Мясной фарш на шампуре", uz: "Sixdagi qiymali kabob", kaa: "Shıshtaǵı qıymalı kabob" } },
     { name: "Пельмени", image: "https://images.pexels.com/photos/8601576/pexels-photo-8601576.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "hot", desc: {
         ru: "Тесто с мясной начинкой", uz: "Go'shtli chuchvara", kaa: "Góshli shúshpara" } },
-    { name: "Жареная рыба", image: "https://images.pexels.com/photos/35267272/pexels-photo-35267272.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "hot", desc: {
-        ru: "С золотистой корочкой", uz: "Tillarang qobiqli", kaa: "Altın reńli qabıqlı" } },
-    { name: "Жареная курица", image: "https://images.pexels.com/photos/33101874/pexels-photo-33101874.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "hot", desc: {
-        ru: "Хрустящая курица", uz: "Qarsildoq tovuq", kaa: "Qıtırlaq tawıq" } },
+
+    { name: "Голубцы", image: "https://images.pexels.com/photos/32604529/pexels-photo-32604529.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "hot", desc: {
+        ru: "Капустные листья с мясом и рисом", uz: "Go'sht va guruchli karam barglari", kaa: "Gósh hám gúrishli kapusta japıraqları" } },
+
+    // ---------- Шашлык ----------
+    { name: "Шашлык из баранины", image: "https://images.pexels.com/photos/31748663/pexels-photo-31748663.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "shashlik", desc: {
+        ru: "Сочная баранина на углях", uz: "Cho'g'da pishgan shirali qo'y go'shti", kaa: "Shoqta pisken shırınlı qoy góshi" } },
+    { name: "Шашлык из говядины", image: "https://images.pexels.com/photos/37080228/pexels-photo-37080228.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "shashlik", desc: {
+        ru: "Говядина на шампуре", uz: "Sixdagi mol go'shti", kaa: "Shıshtaǵı sıyır góshi" } },
+    { name: "Куриный шашлык", image: "https://images.pexels.com/photos/39018443/pexels-photo-39018443.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "shashlik", desc: {
+        ru: "Маринованная курица на углях", uz: "Cho'g'da pishgan marinadlangan tovuq", kaa: "Shoqta pisken marinadlanǵan tawıq" } },
+    { name: "Шашлык из печени", image: "https://images.pexels.com/photos/29358857/pexels-photo-29358857.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "shashlik", desc: {
+        ru: "Печень на шампуре", uz: "Sixdagi jigar", kaa: "Shıshtaǵı bawır" } },
+    { name: "Люля-кебаб", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Lula_kebab.jpg/500px-Lula_kebab.jpg", category: "shashlik", desc: {
+        ru: "Мясной фарш на шампуре", uz: "Sixdagi qiymali kabob", kaa: "Shıshtaǵı qıymalı kabob" } },
 
     // ---------- Дастархан ----------
     { name: "Самса", image: "https://images.pexels.com/photos/16260568/pexels-photo-16260568.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "dastarkhan", desc: {
@@ -76,14 +91,23 @@ const dishes = [
         ru: "Пышные жареные пончики", uz: "Yumshoq qovurilgan bo'g'irsoq", kaa: "Jumsaq quwırılǵan bawırsaq" } },
     { name: "Нан", image: "https://images.pexels.com/photos/20045238/pexels-photo-20045238.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "dastarkhan", desc: {
         ru: "Свежие лепёшки", uz: "Yangi yopilgan non", kaa: "Jańa jabılǵan nan" } },
-    { name: "Фрукты", image: "https://images.pexels.com/photos/38843173/pexels-photo-38843173.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "dastarkhan", desc: {
-        ru: "Яблоки, хурма, виноград", uz: "Olma, xurmo, uzum", kaa: "Alma, xurma, júzim" } },
     { name: "Дыня и арбуз", image: "https://images.pexels.com/photos/29112518/pexels-photo-29112518.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "dastarkhan", desc: {
         ru: "Сладкие и сочные", uz: "Shirin va suvli", kaa: "Dushshı hám suwlı" } },
-    { name: "Сладости", image: "https://images.pexels.com/photos/28498175/pexels-photo-28498175.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "dastarkhan", desc: {
-        ru: "Шоколад, печенье и конфеты", uz: "Shokolad, pechenye va konfetlar", kaa: "Shokolad, pechenye hám konfetler" } },
     { name: "Торт", image: "https://images.pexels.com/photos/29040963/pexels-photo-29040963.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "dastarkhan", desc: {
         ru: "Праздничный торт", uz: "Bayram torti", kaa: "Bayram tortı" } },
+
+    { name: "Жареная рыба", image: "https://images.pexels.com/photos/35267272/pexels-photo-35267272.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "dastarkhan", desc: {
+        ru: "С золотистой корочкой", uz: "Tillarang qobiqli", kaa: "Altın reńli qabıqlı" } },
+    { name: "Жареная курица", image: "https://images.pexels.com/photos/33101874/pexels-photo-33101874.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "dastarkhan", desc: {
+        ru: "Хрустящая курица", uz: "Qarsildoq tovuq", kaa: "Qıtırlaq tawıq" } },
+    { name: "Шоколад", image: "https://images.pexels.com/photos/30222474/pexels-photo-30222474.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "dastarkhan", desc: {
+        ru: "Шоколадные конфеты и плитки", uz: "Shokoladli konfetlar", kaa: "Shokoladlı konfetler" } },
+    { name: "Печенье", image: "https://images.pexels.com/photos/33650331/pexels-photo-33650331.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "dastarkhan", desc: {
+        ru: "Домашнее печенье к чаю", uz: "Choy uchun uy pechenyesi", kaa: "Shay ushın úy pechenyesi" } },
+    { name: "Финики", image: "https://images.pexels.com/photos/20520971/pexels-photo-20520971.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "dastarkhan", desc: {
+        ru: "Сладкие финики", uz: "Shirin xurmo", kaa: "Dushshı xurma" } },
+    { name: "Виноград", image: "https://images.pexels.com/photos/5644863/pexels-photo-5644863.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "dastarkhan", desc: {
+        ru: "Свежий виноград", uz: "Yangi uzum", kaa: "Jańa júzim" } },
 
     // ---------- Напитки ----------
     { name: "Кук чай", image: "https://images.pexels.com/photos/4390022/pexels-photo-4390022.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "drinks", desc: {
@@ -98,8 +122,24 @@ const dishes = [
         ru: "Лимонный газированный напиток", uz: "Limonli gazli ichimlik", kaa: "Limonlı gazlı ishimlik" } },
     { name: "Минеральная вода", image: "https://images.pexels.com/photos/6715989/pexels-photo-6715989.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "drinks", desc: {
         ru: "С газом и без газа", uz: "Gazli va gazsiz", kaa: "Gazlı hám gazsız" } },
-    { name: "Сок", image: "https://images.pexels.com/photos/11009212/pexels-photo-11009212.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "drinks", desc: {
-        ru: "Фруктовые соки", uz: "Meva sharbatlari", kaa: "Miywe shireleri" } }
+    { name: "Сок апельсиновый", image: "https://images.pexels.com/photos/11009212/pexels-photo-11009212.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "drinks", desc: {
+        ru: "Сок в коробке", uz: "Qutidagi sharbat", kaa: "Qutıdaǵı shire" } },
+    { name: "Сок яблочный", image: "https://images.pexels.com/photos/27119208/pexels-photo-27119208.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "drinks", desc: {
+        ru: "Сок в коробке", uz: "Qutidagi sharbat", kaa: "Qutıdaǵı shire" } },
+    { name: "Сок персиковый", image: "https://images.pexels.com/photos/17525269/pexels-photo-17525269.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "drinks", desc: {
+        ru: "Сок в коробке", uz: "Qutidagi sharbat", kaa: "Qutıdaǵı shire" } },
+    { name: "Сок мультифрукт", image: "https://images.pexels.com/photos/18071816/pexels-photo-18071816.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "drinks", desc: {
+        ru: "Сок в коробке", uz: "Qutidagi sharbat", kaa: "Qutıdaǵı shire" } },
+
+    // ---------- Спиртные напитки ----------
+    { name: "Водка", image: "https://images.pexels.com/photos/4167425/pexels-photo-4167425.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "alcohol", desc: {
+        ru: "Охлаждённая водка", uz: "Sovutilgan aroq", kaa: "Salqınlatılǵan araq" } },
+    { name: "Шампанское", image: "https://images.pexels.com/photos/5870786/pexels-photo-5870786.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "alcohol", desc: {
+        ru: "Для праздничного тоста", uz: "Bayram qadahi uchun", kaa: "Bayram qádehi ushın" } },
+    { name: "Вино", image: "https://images.pexels.com/photos/13027857/pexels-photo-13027857.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "alcohol", desc: {
+        ru: "Красное и белое", uz: "Qizil va oq", kaa: "Qızıl hám aq" } },
+    { name: "Коньяк", image: "https://images.pexels.com/photos/8145710/pexels-photo-8145710.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&fit=crop", category: "alcohol", desc: {
+        ru: "Выдержанный коньяк", uz: "Qarigan konyak", kaa: "Qartayǵan konyak" } },
 ];
 
 // ---------- Отрисовка ----------

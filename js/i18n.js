@@ -37,8 +37,10 @@ const translations = {
         "cat.assorti": "Ассорти",
         "cat.soups": "Супы",
         "cat.hot": "Горячие блюда",
+        "cat.shashlik": "Шашлык",
         "cat.dastarkhan": "Дастархан",
-        "cat.drinks": "Напитки"
+        "cat.drinks": "Напитки",
+        "cat.alcohol": "Спиртные напитки"
     },
 
     uz: {
@@ -76,8 +78,10 @@ const translations = {
         "cat.assorti": "Assorti",
         "cat.soups": "Sho'rvalar",
         "cat.hot": "Issiq taomlar",
+        "cat.shashlik": "Shashlik",
         "cat.dastarkhan": "Dasturxon",
-        "cat.drinks": "Ichimliklar"
+        "cat.drinks": "Ichimliklar",
+        "cat.alcohol": "Spirtli ichimliklar"
     },
 
     kaa: {
@@ -115,8 +119,10 @@ const translations = {
         "cat.assorti": "Assorti",
         "cat.soups": "Sorpalar",
         "cat.hot": "Issı awqatlar",
+        "cat.shashlik": "Shashlıq",
         "cat.dastarkhan": "Dasturxan",
-        "cat.drinks": "Ishimlikler"
+        "cat.drinks": "Ishimlikler",
+        "cat.alcohol": "Spirtli ishimlikler"
     }
 };
 
