@@ -256,6 +256,18 @@ a.contact-card { display: block; transition: transform .25s, box-shadow .25s; }
 a.contact-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(18, 23, 41, .12); }
 a.contact-card:hover p, .contact-card a:hover { color: var(--gold); }
 .contact-card p + p { margin-top: 4px; }
+.contact-card .contact-address { font-size: 15px; font-weight: 400; line-height: 1.5; }
+.contact-card .contact-link { margin-top: 10px; font-size: 14px; color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+
+.reviews { background: var(--navy); color: #fff; }
+.reviews .section-title h2 { color: #fff; }
+.reviews-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 24px; }
+.review-card { grid-column: span 2; border: 1px solid rgba(201, 162, 75, .35); padding: 30px 26px; display: flex; flex-direction: column; gap: 14px; }
+.review-card:nth-child(4) { grid-column: 2 / span 2; }
+.review-stars { color: var(--gold); letter-spacing: 3px; font-size: 16px; }
+.review-text { font-family: var(--serif); font-size: 21px; font-style: italic; line-height: 1.45; color: #efe9dc; flex: 1; }
+.review-name { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light); }
+.review-card.placeholder .review-text, .review-card.placeholder .review-name { opacity: .45; }
 
 .site-footer {
     background: var(--navy);
@@ -360,6 +372,8 @@ a.contact-card:hover p, .contact-card a:hover { color: var(--gold); }
 @media (max-width: 900px) {
     .about-grid { grid-template-columns: 1fr; gap: 50px; }
     .feature-grid, .contacts-grid { grid-template-columns: 1fr; }
+    .reviews-grid { grid-template-columns: 1fr; }
+    .review-card, .review-card:nth-child(4) { grid-column: auto; }
     .menu-items { grid-template-columns: 1fr 1fr; gap: 18px; }
 }
 
