@@ -267,7 +267,8 @@ a.contact-card:hover p, .contact-card a:hover { color: var(--gold); }
 .review-stars { color: var(--gold); letter-spacing: 3px; font-size: 16px; }
 .review-text { font-family: var(--serif); font-size: 21px; font-style: italic; line-height: 1.45; color: #efe9dc; flex: 1; }
 .review-name { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light); }
-.review-card.placeholder .review-text, .review-card.placeholder .review-name { opacity: .45; }
+.review-card.placeholder .review-text { opacity: .75; }
+.review-card.placeholder .review-name { opacity: .6; }
 
 .site-footer {
     background: var(--navy);
