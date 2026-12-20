@@ -249,7 +249,7 @@ section { padding: 100px 0; }
 
 .contact-card h3 { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
 
-.contact-card p { font-family: var(--serif); font-size: 22px; color: var(--navy); }
+.contact-card p { font-family: var(--sans); font-size: 17px; font-weight: 500; letter-spacing: .5px; color: var(--navy); }
 
 a.contact-card, .contact-card a { transition: color .2s; }
 a.contact-card { display: block; transition: transform .25s, box-shadow .25s; }
