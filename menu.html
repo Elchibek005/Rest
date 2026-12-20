@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню — HUMO</title>
+    <meta name="description" content="HUMO — ресторан и тойхана для свадеб и торжеств.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="HUMO">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M24 12c-2 4-2 9 0 14 2-5 2-10 0-14z"/>
+                    <path d="M22 24C16 22 10 16 6 8c2 9 6 15 12 19"/>
+                    <path d="M26 24c6-2 12-8 16-16-2 9-6 15-12 19"/>
+                    <path d="M18 30c2 3 4 6 6 10 2-4 4-7 6-10"/>
+                </svg>
+                HUMO
+            </a>
+            <nav class="nav">
+                <a href="index.html" data-i18n="nav.home">Главная</a>
+                <a href="menu.html" class="active" data-i18n="nav.menu">Меню</a>
+                <a href="index.html#contacts" data-i18n="nav.contacts">Контакты</a>
+            </nav>
+            <div class="lang-switch" role="group" aria-label="Language">
+                <button data-lang="ru">RU</button>
+                <button data-lang="uz">UZ</button>
+                <button data-lang="kaa">QQ</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <header class="page-hero">
+            <p class="eyebrow">HUMO · Toyxana</p>
+            <h1 data-i18n="menu.title">Свадебное меню</h1>
+            <div class="ornament"><span></span></div>
+            <p data-i18n="menu.lead">Блюда, которые мы готовим для вашего торжества</p>
+        </header>
+
+        <nav class="filters">
+            <div class="container" id="filters"></div>
+        </nav>
+
+        <div class="menu-body">
+            <div class="container" id="menu"></div>
+        </div>
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="logo">HUMO</div>
+        <p>© <span id="year"></span> HUMO Toyxana · <span data-i18n="footer.rights">Все права защищены</span></p>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+</html>
